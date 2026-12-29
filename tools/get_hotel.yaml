@@ -1,0 +1,33 @@
+identity:
+  name: get_hotel
+  author: iquota
+  label:
+    en_US: Hotel details
+description:
+  human:
+    en_US: 'Full details of a property: description, amenities, its own photos, location, rooms, check-in times and payment
+      terms.'
+  llm: 'Full details of a hotel: description, amenities, photos, location, rooms, check-in times, children policy and payment
+    terms. Show the traveller only the property''s own photos from this result, never images found elsewhere.'
+parameters:
+- name: hotel_code
+  type: string
+  required: true
+  form: llm
+  label:
+    en_US: Hotel code
+  human_description:
+    en_US: hotel_code returned by search_hotels (e.g. ES-ATL-0001).
+  llm_description: hotel_code returned by search_hotels (e.g. ES-ATL-0001).
+- name: language
+  type: string
+  required: false
+  form: llm
+  label:
+    en_US: Language
+  human_description:
+    en_US: Language the traveller writes in, ISO code (en, es, de, fr, it, pt, nl...).
+  llm_description: Language the traveller writes in, ISO code (en, es, de, fr, it, pt, nl...).
+extra:
+  python:
+    source: tools/get_hotel.py

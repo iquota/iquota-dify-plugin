@@ -1,0 +1,5 @@
+NOTAS-IQUOTA.md
+__pycache__/
+*.pyc
+LICENSE
+.git/

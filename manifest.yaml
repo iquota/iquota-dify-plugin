@@ -1,0 +1,35 @@
+version: 0.0.1
+type: plugin
+author: iquota
+name: iquota
+label:
+  en_US: iQuota - book independent hotels direct
+  es_ES: iQuota - reserva directa en hoteles independientes
+description:
+  en_US: Search live availability, check prices and book independent hotels, apartments and villas directly with the property. Free; the guest pays at the property.
+  es_ES: Busca disponibilidad, comprueba precios y reserva hoteles, apartamentos y villas independientes directamente con el alojamiento. Gratis; el huésped paga en el alojamiento.
+icon: icon.png
+repo: https://github.com/iquota/iquota-dify-plugin
+created_at: 2026-12-26T16:30:00.000000+01:00
+resource:
+  memory: 268435456
+  permission:
+    tool:
+      enabled: false
+network:
+  domains:
+    - iquota.io
+plugins:
+  tools:
+    - provider/iquota.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: 1.0.0
+privacy: PRIVACY.md

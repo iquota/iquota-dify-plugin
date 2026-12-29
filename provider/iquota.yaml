@@ -1,0 +1,19 @@
+identity:
+  author: iquota
+  name: iquota
+  label:
+    en_US: iQuota
+  description:
+    en_US: Direct booking with independent hotels, apartments and villas. No API key needed. The guest pays at the property.
+    es_ES: Reserva directa con hoteles, apartamentos y villas independientes. Sin clave. El huésped paga en el alojamiento.
+  icon: icon.png
+  tags:
+    - travel
+tools:
+  - tools/search_hotels.yaml
+  - tools/get_hotel.yaml
+  - tools/check_rate.yaml
+  - tools/book_hotel.yaml
+extra:
+  python:
+    source: provider/iquota.py

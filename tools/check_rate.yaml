@@ -1,0 +1,31 @@
+identity:
+  name: check_rate
+  author: iquota
+  label:
+    en_US: Check rate
+description:
+  human:
+    en_US: Re-check price and availability of an option right before booking.
+  llm: Re-check price and availability of an option right before booking. Use the rate_key from search_hotels (valid 30 minutes).
+parameters:
+- name: rate_key
+  type: string
+  required: true
+  form: llm
+  label:
+    en_US: Rate key
+  human_description:
+    en_US: rate_key of an option returned by search_hotels.
+  llm_description: rate_key of an option returned by search_hotels.
+- name: language
+  type: string
+  required: false
+  form: llm
+  label:
+    en_US: Language
+  human_description:
+    en_US: Language the traveller writes in, ISO code (en, es, de, fr, it, pt, nl...).
+  llm_description: Language the traveller writes in, ISO code (en, es, de, fr, it, pt, nl...).
+extra:
+  python:
+    source: tools/check_rate.py
