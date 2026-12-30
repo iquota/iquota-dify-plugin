@@ -10,6 +10,9 @@ description:
   es_ES: Busca disponibilidad, comprueba precios y reserva hoteles, apartamentos y villas independientes directamente con el alojamiento. Gratis; el huésped paga en el alojamiento.
 icon: icon.png
 repo: https://github.com/iquota/iquota-dify-plugin
+contact: hello@iquota.io
+tags:
+  - travel
 created_at: 2026-12-26T16:30:00.000000+01:00
 resource:
   memory: 268435456
